@@ -19,7 +19,7 @@ env:
 jobs:
   check:
     name: Check & Test
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v5
 
@@ -79,7 +79,7 @@ jobs:
   # runs on a freshly wiped sandbox HOME, never the runner's own.
   e2e:
     name: Headless E2E
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v5
 
